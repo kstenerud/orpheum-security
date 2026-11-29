@@ -1,10 +1,11 @@
 orpheum-signed release 1
 id op1-omdklrmb2exvylgki3r3newxmjcq2a2p46bhonezobw2zjemd23a
 root-version 2
-sequence 17
-issued 2026-11-29T03:56:27Z
-expires 2026-12-29T03:56:27Z
-latest v0.8.18
+sequence 18
+issued 2026-11-29T13:16:05Z
+expires 2026-12-29T13:16:05Z
+latest v0.8.19
+image v0.8.19 sha256:7398face16739e45a6c181e0d8841e9c99d595601e42d9fc409ba268901ad24f
 image v0.8.18 sha256:d9de1549ffa30f13f3364e3eadb8ff7f878889acac7d91ac39bc13db922b0cdd
 image v0.8.17 sha256:d0f02b4068e6d3f3608dff259f74cb022eb1fb7cb2c422f5de02ed97a685caab
 image v0.8.16 sha256:3973e5b179a53060c31ccaa91c6216d8f397d50debfd91e2a12e574678b7dc6c
@@ -21,4 +22,5 @@ image v0.8.5 sha256:956f4dfb2c78a115af14796f556e2fc4fb0f0b235a229539ba3da3f231b9
 image v0.8.4 sha256:7d37b821b8e7bca85a79866ebb37e84f3c8e6cc827d377b1ea090e5a6b29894b
 image v0.8.2 sha256:b09f1133da537d30e52fc93078b35fcfc505ff7433c193399ba3be0802b03d20
 image v0.4.0 sha256:bfe947af77f9decf5dbe137db2a1163c1b269255d7d491e5329678c22d429bfc
+needs v0.8.19 discovery-core=1
 pull ghcr.io/kstenerud/orpheum
