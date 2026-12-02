@@ -1,10 +1,11 @@
 orpheum-signed release 1
 id op1-omdklrmb2exvylgki3r3newxmjcq2a2p46bhonezobw2zjemd23a
 root-version 2
-sequence 20
-issued 2026-11-30T13:36:20Z
-expires 2026-12-30T13:36:20Z
-latest v0.8.22
+sequence 21
+issued 2026-12-02T05:45:24Z
+expires 2027-01-01T05:45:24Z
+latest v0.8.23
+image v0.8.23 sha256:510e1ed96c229c9aaf9f92c73daf3e93f8bf9c74fe791f23ae40c1f972185e5e
 image v0.8.22 sha256:cc1c541ad920ef5a09b1ea55efbfa566dccbbb74ec56c909081759094b52e611
 image v0.8.20 sha256:6c94933082c2f7369054dba9be61546638cddba90c88a44824f80869b996bf2f
 image v0.8.19 sha256:7398face16739e45a6c181e0d8841e9c99d595601e42d9fc409ba268901ad24f
@@ -24,6 +25,7 @@ image v0.8.5 sha256:956f4dfb2c78a115af14796f556e2fc4fb0f0b235a229539ba3da3f231b9
 image v0.8.4 sha256:7d37b821b8e7bca85a79866ebb37e84f3c8e6cc827d377b1ea090e5a6b29894b
 image v0.8.2 sha256:b09f1133da537d30e52fc93078b35fcfc505ff7433c193399ba3be0802b03d20
 image v0.4.0 sha256:bfe947af77f9decf5dbe137db2a1163c1b269255d7d491e5329678c22d429bfc
+needs v0.8.23 discovery-core=1
 needs v0.8.22 discovery-core=1
 needs v0.8.20 discovery-core=1
 needs v0.8.19 discovery-core=1
