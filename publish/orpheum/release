@@ -1,10 +1,11 @@
 orpheum-signed release 1
 id op1-omdklrmb2exvylgki3r3newxmjcq2a2p46bhonezobw2zjemd23a
 root-version 2
-sequence 40
-issued 2026-12-24T10:41:52Z
-expires 2027-01-23T10:41:52Z
-latest v0.9.1
+sequence 41
+issued 2026-12-25T16:25:28Z
+expires 2027-01-24T16:25:28Z
+latest v0.10.0
+image v0.10.0 sha256:2d7badde9532db69a85c8e49c13e1ef969f89ba2fd2413bae97182e06f0ca3d7
 image v0.9.1 sha256:5a2cb44c547eeea80a701e3f111ce3a64dddfe4affd069237160e24a9e68ad41
 image v0.9.0 sha256:769a40fb71e653ffa07956984d527cab1b04588108e5c1cf5ef9998b0fd78b6b
 image v0.8.44 sha256:e14e605bbe17ab6bf49dd7cbc5b995038ed8d4d51934bc46c467583b2c40ed17
@@ -24,7 +25,7 @@ image v0.8.27 sha256:a6454e27fc2394dd9b2d6d431e66eeb5b4c4de3c812ed2e82f7cefbab95
 image v0.8.26 sha256:ed9203353b87ac3eab489ba19953b704baf9ea2694703fc42638e0bb7fcb42e5
 image v0.8.25 sha256:ed7eef300170a082288dd205bef29a2441c5413f66e256dc01ab8c0a37d4bdf2
 image v0.8.24 sha256:59980e7c54193e6444fde01f38a8c31d9a21194fa00a2d10a902f309ab237386
-image v0.8.23 sha256:510e1ed96c229c9aaf9f92c73daf3e93f8bf9c74fe791f23ae40c1f972185e5e
+needs v0.10.0 discovery-core=1
 needs v0.9.1 discovery-core=1
 needs v0.9.0 discovery-core=1
 needs v0.8.44 discovery-core=1
@@ -44,9 +45,12 @@ needs v0.8.27 discovery-core=1
 needs v0.8.26 discovery-core=1
 needs v0.8.25 discovery-core=1
 needs v0.8.24 discovery-core=1
-needs v0.8.23 discovery-core=1
+commit v0.10.0 76fc0d4d8bdf60d2dabdc65a9aef28d5fe2832e0
 commit v0.9.1 2de9bb6a63223ae423ca3468fb2ee67974fb7933
+build v0.10.0 https://github.com/kstenerud/orpheum/actions/runs/51813828598
 build v0.9.1 https://github.com/kstenerud/orpheum/actions/runs/51567441672
+sbom v0.10.0 sha256:7610bb7ef25c5ff25e944175f78c618bdd02d0dfac1eaff54eb2ff7b340d67c9
 sbom v0.9.1 sha256:da05620dd3f248c9aaeef0d2e7c026f4e214b5f96e89b76f2392ae00f13e14c3
+install v0.10.0 sha256:61545f6463c449b1f5e9cfd2fddde89aeeef5a0c10d35c8be28e41adca1c3727
 install v0.9.1 sha256:61545f6463c449b1f5e9cfd2fddde89aeeef5a0c10d35c8be28e41adca1c3727
 pull ghcr.io/kstenerud/orpheum
