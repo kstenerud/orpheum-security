@@ -1,0 +1,61 @@
+orpheum-signed release 1
+id op1-omdklrmb2exvylgki3r3newxmjcq2a2p46bhonezobw2zjemd23a
+root-version 2
+sequence 42
+issued 2026-12-26T09:07:27Z
+expires 2027-01-25T09:07:27Z
+latest v0.11.0
+image v0.11.0 sha256:23e28a83bb73e05f87a20d91e7870328720933926d01d2b078e94c521b2cc65a
+image v0.10.0 sha256:2d7badde9532db69a85c8e49c13e1ef969f89ba2fd2413bae97182e06f0ca3d7
+image v0.9.1 sha256:5a2cb44c547eeea80a701e3f111ce3a64dddfe4affd069237160e24a9e68ad41
+image v0.9.0 sha256:769a40fb71e653ffa07956984d527cab1b04588108e5c1cf5ef9998b0fd78b6b
+image v0.8.44 sha256:e14e605bbe17ab6bf49dd7cbc5b995038ed8d4d51934bc46c467583b2c40ed17
+image v0.8.43 sha256:77d21a012110a4e5d56d3ac4f50135ab5182d18e0f533cc68e2f30f698205e39
+image v0.8.42 sha256:fd12f066f780e2c6d54a7a442dbf0630681e293ba3756dbe33c021ca7a99cdc9
+image v0.8.41 sha256:aabd550d7aa6c67511b34a4a62251664cae73e7da90b16b7d0c03c031438e419
+image v0.8.39 sha256:106b52f29223c5c6d0a16df080eff2b51aebc258a5d37d72e93c8462973c6484
+image v0.8.38 sha256:382f3de9e0b7d7634ad456de6d69f80b5a1057dc43ef30403a7b63ac85c3ca04
+image v0.8.37 sha256:ec1a8ca1ff69f8e919590d8077176ec0b80012389c56261cf39855aa8877143e
+image v0.8.36 sha256:bd3d4dea6aef110c27b0cbbbc04673aa4ee6089f6be96f0429e413b6233eea19
+image v0.8.35 sha256:8faf74ff5e5d5c3298e6bfc1b1a9754754b829ba2fe428d01b952c978f40b346
+image v0.8.34 sha256:3be67a726639a3e8c362d30ce4ad4662be3ab2c7f954a0c8292f1654cdea9bc6
+image v0.8.30 sha256:e1ef4765c1be4036004e99dda3f29912d842e31b811055a9ab1f30c8d326c162
+image v0.8.29 sha256:67c93dc3079e54f8a92216482570086e36284616e18e017284b2e5fc0244adfd
+image v0.8.28 sha256:9f4d60b5db85499748e507f9487acff14e61d27776c138ff2f0a16b428f2f83f
+image v0.8.27 sha256:a6454e27fc2394dd9b2d6d431e66eeb5b4c4de3c812ed2e82f7cefbab95f884c
+image v0.8.26 sha256:ed9203353b87ac3eab489ba19953b704baf9ea2694703fc42638e0bb7fcb42e5
+image v0.8.25 sha256:ed7eef300170a082288dd205bef29a2441c5413f66e256dc01ab8c0a37d4bdf2
+needs v0.11.0 discovery-core=1
+needs v0.10.0 discovery-core=1
+needs v0.9.1 discovery-core=1
+needs v0.9.0 discovery-core=1
+needs v0.8.44 discovery-core=1
+needs v0.8.43 discovery-core=1
+needs v0.8.42 discovery-core=1
+needs v0.8.41 discovery-core=1
+needs v0.8.39 discovery-core=1
+needs v0.8.38 discovery-core=1
+needs v0.8.37 discovery-core=1
+needs v0.8.36 discovery-core=1
+needs v0.8.35 discovery-core=1
+needs v0.8.34 discovery-core=1
+needs v0.8.30 discovery-core=1
+needs v0.8.29 discovery-core=1
+needs v0.8.28 discovery-core=1
+needs v0.8.27 discovery-core=1
+needs v0.8.26 discovery-core=1
+needs v0.8.25 discovery-core=1
+commit v0.11.0 2cb44b1387822e64fde40323867f10e236dc0862
+commit v0.10.0 76fc0d4d8bdf60d2dabdc65a9aef28d5fe2832e0
+commit v0.9.1 2de9bb6a63223ae423ca3468fb2ee67974fb7933
+build v0.11.0 https://github.com/kstenerud/orpheum/actions/runs/51925626708
+build v0.10.0 https://github.com/kstenerud/orpheum/actions/runs/51813828598
+build v0.9.1 https://github.com/kstenerud/orpheum/actions/runs/51567441672
+sbom v0.11.0 sha256:13ebdb37076b3ad236fac2cc60d8bfd26e08752d9449a8a8e81d2b4fb1968e83
+sbom v0.10.0 sha256:7610bb7ef25c5ff25e944175f78c618bdd02d0dfac1eaff54eb2ff7b340d67c9
+sbom v0.9.1 sha256:da05620dd3f248c9aaeef0d2e7c026f4e214b5f96e89b76f2392ae00f13e14c3
+install v0.11.0 sha256:61545f6463c449b1f5e9cfd2fddde89aeeef5a0c10d35c8be28e41adca1c3727
+install v0.10.0 sha256:61545f6463c449b1f5e9cfd2fddde89aeeef5a0c10d35c8be28e41adca1c3727
+install v0.9.1 sha256:61545f6463c449b1f5e9cfd2fddde89aeeef5a0c10d35c8be28e41adca1c3727
+schema v0.11.0 134
+pull ghcr.io/kstenerud/orpheum
